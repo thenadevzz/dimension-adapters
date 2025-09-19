@@ -56,6 +56,12 @@ const adapter: Adapter = {
       start: '2024-11-18',
     },
   },
+  methodology: {
+    Fees: "All swap fees paid by users.",
+    UserFees: "All swap fees paid by users.",
+    Revenue: "All swap fees are revenue.",
+    HoldersRevenue: "All revenue are distributed to veTHE holders.",
+  }
 };
 
 export default adapter;
